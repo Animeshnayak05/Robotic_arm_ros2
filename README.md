@@ -1,11 +1,15 @@
 # Robotic_arm_ros2
 # 5-DOF Robotic Arm with ROS2
-
+<img width="617" height="324" alt="image" src="https://github.com/user-attachments/assets/69e7af7c-d223-4bbf-bae2-3b7d4dce50e8" />
+<img width="738" height="414" alt="image" src="https://github.com/user-attachments/assets/7150de8e-37a3-436d-ab9c-7d6623eda13b" />
+<img width="700" height="438" alt="image" src="https://github.com/user-attachments/assets/9ba20dc7-90ac-45bc-96d0-c67f4a0a1cdb" />
+<img width="640" height="229" alt="image" src="https://github.com/user-attachments/assets/d14247a7-bd20-4731-8254-0f477bf33778" />
+##  📑Table of Contents
 ## Overview
 
 This project is a custom-designed 5-DOF robotic arm developed for learning robotics, CAD design, embedded systems, and ROS2.
 
-The robot was designed in SolidWorks, physically assembled using servo motors, controlled through Arduino, and integrated into ROS2 using URDF for visualization in RViz2.
+The robot was designed in SolidWorks, physically assembled using servo motors, controlled through Arduino, and integrated into ROS2 using URDF for visualization in RViz2. further Gazebo simulation has also been integrated
 
 
 
@@ -20,7 +24,8 @@ The robot was designed in SolidWorks, physically assembled using servo motors, c
 - URDF Model Generation
 - ROS2 Integration
 - RViz2 Visualization
-- Expandable for Gazebo and MoveIt2
+- Gazebo simulation
+- Expandable for  MoveIt2
 
 
 
@@ -48,20 +53,20 @@ The robot was designed in SolidWorks, physically assembled using servo motors, c
 ## Project Workflow
 
 Physical Robot
-↓
+⬇️
 SolidWorks Design
-↓
+⬇️
 URDF Export
-↓
+⬇️
 ROS2 Package
-↓
+⬇️
 Robot State Publisher
-↓
+⬇️
 Joint State Publisher
-↓
+⬇️
 RViz2 Visualization
-
-
+⬇️
+Gazebo 
 
 ## Current Status
 
@@ -71,10 +76,10 @@ RViz2 Visualization
 - URDF Generated
 - ROS2 Integration Completed
 - RViz2 Visualization Completed
-
+- Gazebo physical robot physics 
 ### Upcoming Work
 
-- Gazebo Simulation
+
 - MoveIt2 Integration
 - Trajectory Planning
 - Real-Time ROS2 Servo Control
