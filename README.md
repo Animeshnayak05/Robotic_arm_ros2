@@ -70,6 +70,11 @@ RViz2 Visualization
 ➡️
 Gazebo 
 
+###Repository Structure
+CAD
+Assembly
+
+
 ## Current Status
 
 - Physical Robot Completed
