@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="URDF_ROBOT_FOLDER">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0.0028865 -0.021666 0.014745"
+        rpy="0 0 0" />
+      <mass
+        value="0.57339" />
+      <inertia
+        ixx="0.0021063"
+        ixy="1.2753E-06"
+        ixz="-1.6958E-09"
+        iyy="0.0034712"
+        iyz="-3.2249E-09"
+        izz="0.0021556" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link_1">
+    <inertial>
+      <origin
+        xyz="-0.077224 0.090114 -0.0017501"
+        rpy="0 0 0" />
+      <mass
+        value="1.2232" />
+      <inertia
+        ixx="0.0064172"
+        ixy="0.0052655"
+        ixz="-4.6303E-05"
+        iyy="0.0078453"
+        iyz="5.4276E-05"
+        izz="0.012972" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_1"
+    type="revolute">
+    <origin
+      xyz="0.0028517 -0.014744 0.013583"
+      rpy="1.5708 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_1" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="1.57"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_2">
+    <inertial>
+      <origin
+        xyz="-0.070695 0.0090988 0.00013479"
+        rpy="0 0 0" />
+      <mass
+        value="0.22095" />
+      <inertia
+        ixx="0.00013629"
+        ixy="6.9683E-06"
+        ixz="4.8291E-06"
+        iyy="0.0017748"
+        iyz="-1.4478E-08"
+        izz="0.0016473" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 0.35" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_2"
+    type="revolute">
+    <origin
+      xyz="-0.15 0.16 0.013691"
+      rpy="1.5708 0 -1.1169" />
+    <parent
+      link="link_1" />
+    <child
+      link="link_2" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="0"
+      upper="0.698"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_3">
+    <inertial>
+      <origin
+        xyz="0.035468 5.5511E-17 0.025871"
+        rpy="0 0 0" />
+      <mass
+        value="0.16031" />
+      <inertia
+        ixx="0.00033964"
+        ixy="-5.421E-20"
+        ixz="-2.0623E-05"
+        iyy="0.00036616"
+        iyz="-5.6074E-19"
+        izz="5.9558E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_3"
+    type="revolute">
+    <origin
+      xyz="-0.2 0 0.00082254"
+      rpy="-0.8083 0 -1.5708" />
+    <parent
+      link="link_2" />
+    <child
+      link="link_3" />
+    <axis
+      xyz="1 0 0" />
+    <limit
+      lower="0"
+      upper="0.698"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_4">
+    <inertial>
+      <origin
+        xyz="-0.0081568 -4.0264E-05 -0.043306"
+        rpy="0 0 0" />
+      <mass
+        value="0.0535" />
+      <inertia
+        ixx="3.4577E-05"
+        ixy="4.708E-08"
+        ixz="-1.2146E-05"
+        iyy="4.9199E-05"
+        iyz="2.2008E-08"
+        izz="2.9696E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_4"
+    type="revolute">
+    <origin
+      xyz="0.041691 0 0.1242"
+      rpy="-3.1416 0 0.054375" />
+    <parent
+      link="link_3" />
+    <child
+      link="link_4" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="1.57"
+      effort="10"
+      velocity="1" />
+  </joint>
+  <link
+    name="link_5">
+    <inertial>
+      <origin
+        xyz="-0.01482 1.3878E-17 0.0046453"
+        rpy="0 0 0" />
+      <mass
+        value="0.03426" />
+      <inertia
+        ixx="8.0359E-06"
+        ixy="-1.7551E-20"
+        ixz="7.5128E-08"
+        iyy="1.5187E-05"
+        iyz="1.8522E-21"
+        izz="1.7101E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://URDF_ROBOT_FOLDER/meshes/link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_5"
+    type="revolute">
+    <origin
+      xyz="0 0 -0.078989"
+      rpy="1.5708 0 -1.5708" />
+    <parent
+      link="link_4" />
+    <child
+      link="link_5" />
+    <axis
+      xyz="0 0 -1" />
+    <limit
+      lower="0"
+      upper="-1.57"
+      effort="10"
+      velocity="1" />
+  </joint>
+</robot>
