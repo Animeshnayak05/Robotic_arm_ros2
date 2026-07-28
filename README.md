@@ -53,19 +53,19 @@ The robot was designed in SolidWorks, physically assembled using servo motors, c
 ## Project Workflow
 
 Physical Robot
-⬇️
+➡️
 SolidWorks Design
-⬇️
+➡️
 URDF Export
-⬇️
+➡️
 ROS2 Package
-⬇️
+➡️
 Robot State Publisher
-⬇️
+➡️
 Joint State Publisher
-⬇️
+➡️
 RViz2 Visualization
-⬇️
+➡️
 Gazebo 
 
 ## Current Status
